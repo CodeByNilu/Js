@@ -1,0 +1,1 @@
+console.log("Hello Nilu! JavaScript is working 🚀");
